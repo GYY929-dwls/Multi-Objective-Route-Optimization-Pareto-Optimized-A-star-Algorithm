@@ -92,3 +92,8 @@
   * 'shortest': 最短路径优先
   * 'max_radiation': 最大辐射优先
   * 'balanced': 平衡模式
+ 
+  ## 项目声明
+
+**作者**：Yuanyuan Guo  
+**单位**：暨南大学 网络空间安全学院 2023级
